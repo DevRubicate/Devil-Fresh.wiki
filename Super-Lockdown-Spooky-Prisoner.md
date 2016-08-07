@@ -7,18 +7,18 @@ Often a Spooky Prisoner will escape due to a very tiny mistake, such as a grain 
 # Rad things you can do to make him even spookier
 
 * In a perpetual state that would normally be deadly
-** Swords stabbed in him
-** Set on fire
-** In a vat of acid
-** Crush him under something
-** Etc.
+    * Swords stabbed in him
+    * Set on fire
+    * In a vat of acid
+    * Crush him under something
+    * Etc.
 * Giant chains
-** You can also have huge weights on the ends of the chains
-** Also locks, straight-jacket, binding in general.
+    * You can also have huge weights on the ends of the chains
+    * Also locks, straight-jacket, binding in general.
 * Put him in a very deep hole
 * Magic seals, obviously
 * Guardians
-** More mystical guardians = spookier prisoner.
+    * More mystical guardians = spookier prisoner.
 
 # Notable Examples
 
