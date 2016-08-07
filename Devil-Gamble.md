@@ -8,6 +8,6 @@
 * Dante from Devil May Cry
     * Let's Rock 'n' Roll, baby!
 * Satan from the Shin Megumi Tensai series
-    *especially Devil Children: Dark Version, cause it's the best.
+    * especially Devil Children: Dark Version, cause it's the best.
 * The Gamble Fish from Gamble Fish
 * The Wind Fish from Legend of Wind Fish: Zelda's Cap
