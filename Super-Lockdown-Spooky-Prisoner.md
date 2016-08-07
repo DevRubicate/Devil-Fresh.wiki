@@ -24,5 +24,4 @@ Often a Spooky Prisoner will escape due to a very tiny mistake, such as a grain 
 
 * Jinbe from One Piece
 * Kai-Lan from Kung-Fu-Panda
-* Kim's D&D Guy who summons the mysterious space rivals
 * The awesome picture I drew when I was like 14 of the prisoner with a magic sword stabbed in his back
