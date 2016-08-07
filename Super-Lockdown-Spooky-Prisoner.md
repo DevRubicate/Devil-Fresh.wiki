@@ -1,6 +1,6 @@
 # Introduction
 
-The Spooky Prisoner is a prisoner locked up under extreme conditions, to the point of absurdity, due to his incredibly danger/strength. Usually the Spooky Prisoner can't be killed by means available to his cpators, leading to his extreme incarceration as an alternative.
+The Spooky Prisoner is a prisoner locked up under extreme conditions, to the point of absurdity, due to his incredible danger/strength. Usually the Spooky Prisoner can't be killed by means available to his cpators, leading to his extreme incarceration as an alternative.
 
 Often a Spooky Prisoner will escape due to a very tiny mistake, such as a grain of dust or a feather dropping into his cell, or a noise vibrating one of his locks loose.
 
