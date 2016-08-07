@@ -1,1 +1,1 @@
-Welcome to the Knowledge-Wisdom wiki!
+Welcome to the Devil Fresh Wiki
