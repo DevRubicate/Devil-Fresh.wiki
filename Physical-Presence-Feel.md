@@ -3,6 +3,8 @@
 The ingame locations in games can have a distinct feeling of physical presence. The opposite of this is when a game feels like it only has one area that shifts in background and tile composition. The feeling of physical presence can greatly help player immersion.
 
 # Ways to heighten this effect
+## Themed Locations
+By giving various world locations their own graphics, color scheme, enemy fauna, and music, the feeling of distinctiveness can be increased. This greatly helps separate the world into many different areas, rather than one big physical distance that the player must conquer.
 
 # Pitfalls
 ## Fast Travel
