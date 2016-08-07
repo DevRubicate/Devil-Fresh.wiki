@@ -25,7 +25,7 @@ The basic gist of the game is survival. You have to work hard not to have your b
 ## Nighttime Monsters
 During the night, monsters appear and attack the city from all edges. Being outside the city wall during night is suicidal. The player is forced to gather food and other resources outside the city walls during the day, and then huddle up in defense inside the walls at night, fighting off the monsters.
 
-## Monster dens
+## Monster Dens
 These are the spots where monsters spawn. During the day they are harmless, but monsters will still start popping out if players attack them. Destroying all monster dens is the winning condition.
 
 ## Dark Warlords
