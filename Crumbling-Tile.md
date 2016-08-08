@@ -1,7 +1,6 @@
 # Description
 When the player touches these tiles, they crack and disappear. There are many variants.
 
-
 ## Tile that crumble after a delay on touch
 This sort of crumbling tile can be used as an tricky blockade for the player, especially when combined with
 ### Uses
