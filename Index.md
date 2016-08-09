@@ -7,7 +7,7 @@
 
 ## Game Design Tropes
 * [[Physical Presence Feel]]
-* [[List of Platforming Mechanics]]
+* [[List of Platformer Mechanics]]
 
 ## Content Tropes
 * [[Super Lockdown Spooky Prisoner]]
