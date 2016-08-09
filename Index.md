@@ -9,6 +9,7 @@
 * [[Physical Presence Feel]]
 * [[List of Platformer Mechanics]]
 * [[Grokking]]
+* [[Fuzzy Stats]]
 
 ## Content Tropes
 * [[Super Lockdown Spooky Prisoner]]
