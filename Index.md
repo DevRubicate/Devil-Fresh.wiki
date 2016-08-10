@@ -4,6 +4,7 @@
 * [[City Base vs Nighttime Monsters]]
 * [[The Devil's World]]
 * [[The Knight and the Thief]]
+* [[Fighting Platformer]]
 
 ## Game Design Tropes
 * [[Physical Presence Feel]]
