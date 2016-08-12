@@ -7,7 +7,7 @@ Anti-Fun is an especially useful concept when dealing with balance concerns. Oft
 # Examples
 
 * Many features in competitive multiplayer games
-    * CC in mobas
+    * CC in MOBAs
     * Combos in fighting games
     * In general, anything that empowers one player by allowing them to restrict the other player
         * Even instances high damage can produce substantial anti-fun, by way of zoning or causing death.
