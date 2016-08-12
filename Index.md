@@ -7,6 +7,7 @@
 * [[Fighting Platformer]]
 
 ## Game Design Tropes
+* [[Anti-Fun]]
 * [[Physical Presence Feel]]
 * [[List of Platformer Mechanics]]
 * [[Grokking]]
