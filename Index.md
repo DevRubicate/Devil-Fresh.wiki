@@ -5,6 +5,7 @@
 * [[The Devil's World]]
 * [[The Knight and the Thief]]
 * [[Fighting Platformer]]
+* [[The Giant Slayer]]
 
 ## Game Design Tropes
 * [[Anti-Fun]]
