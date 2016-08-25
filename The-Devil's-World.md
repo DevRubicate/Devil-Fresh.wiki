@@ -46,7 +46,14 @@ Since the net worth of all players is always visible, during the last artifact's
 One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for the final bid. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or easy to conquer by simply bidding their maximum plus one.
 
 # Story
-It's the devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
+It's the Devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
+## Player
+The player is an interloper to the Devil's world. For mysterious reasons, the exact nature of the player's avatar is never fully clarified, although several deeply secret dialogs might give a few suggestive hints.
+
+The Devil talks as if he knows the truth of the matter, and finds it mostly amusing and somewhat interesting. He is mostly interested in testing the player, and possibly exchanging philosophical devilish arguments about the nature of gambling, chance, destiny and luck.
+
+## The Devil
+The last boss of the game. Needs an obviously amazing and epic showdown of gambling. I'm thinking maybe that the player can challenge him to any prior gambling game he has encountered, but the Devil uses perfect AI and perfect luck to always have a uncanny 100% win rate on everything. It doesn't matter if you are flipping a coin, he gets heads a thousand times in a row if he needs it.
 
 # Subsystems
 ## NPC
