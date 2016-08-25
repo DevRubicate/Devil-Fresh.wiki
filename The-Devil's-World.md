@@ -46,6 +46,7 @@ Since the net worth of all players is always visible, during the last artifact's
 One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for the final bid. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or easy to conquer by simply bidding their maximum plus one.
 
 # Story
+It's the devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
 
 # Subsystems
 ## NPC
