@@ -55,6 +55,11 @@ The Devil talks as if he knows the truth of the matter, and finds it mostly amus
 ## The Devil
 The last boss of the game. Needs an obviously amazing and epic showdown of gambling. I'm thinking maybe that the player can challenge him to any prior gambling game he has encountered, but the Devil uses perfect AI and perfect luck to always have a uncanny 100% win rate on everything. It doesn't matter if you are flipping a coin, he gets heads a thousand times in a row if he needs it.
 
+## The Companion
+Early on the player should gain a companion that follows him around. This companion is somewhat naive about gambling, and the player's avatar often has to explain various obvious tactics and angles to some of the gambling games (as an added bonus we also tell the human player to get him started on cracking the game). This allows us to have ad-hoc arbitrary dialog pretty much whenever we need it, without it feeling unnatural (as an hostile gambling enemy might not be a natural target for conversation).
+
+As a twist, this companion might be somebody really important. Maybe somebody planted by the Devil to keep an eye on the player, or maybe some party responsible for the player's interloper entry into The Devil's World.
+
 # Subsystems
 ## NPC
 ### NPC affection
