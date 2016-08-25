@@ -12,3 +12,16 @@ Solution: When the revolver chamber is spun, it will always settle so that the t
 By putting the player's bullet right to the left or right of the enemy player's bullet, the player ensures that the two bullets are at the bottom together, and there will be 5 empty chambers before the 6th one which contains a bullet. The player can then fire the gun against himself 4-5 times, ensuring that when it's the enemy player's turn he will definitely be firing the live bullet.
 
 Ingame: The player might win this out of pure luck, so the situation should probably be set up so that he has to defeat several opponents in a row, maybe in a very horrifying elimination qualifier round against a whole group of rivals.
+
+##Money Box
+There is a box. All players begin the game by paying the fee to participate in the game. The collective fees are all put in the box. The players then take turns withdrawing money from the box. Money can only be withdrawn in certain sized bulks, for instance the sizes might be: $100, $300, $500.
+
+The game ends when the last money is withdrawn from the box. Then after the game is over, the player with the most money, and the player who withdrew the last money in the box, are both penalized. They lose the money they have withdrawn from the box this round. The money is distributed to the other players who were not penalized. In case of ties all tied players are penalized.
+
+Solution: The most basic move is to grab $500 from the box every turn, since that maximizes your winnings. This means we can easily calculate how the game will end up unless somebody takes a lesser amount. For instance, if there are five players that each paid $2000 for a total of $10000 in the box, then $500 can be withdrawn 20 times, which means that the turn will rotate among the players 4 times before ending with the player right before the starting player.
+
+Once this happens, this player will be penalized if he opts for $500, so he takes $300 instead, pushing defeat over to the two next players, who will pick $100 each and be penalized for having the most money and for taking the last money.
+
+Thus, to win the game, those players who will be penalized by this outcome must pick a smaller amount than $500 on prior rounds to change the outcome. They key to victory is knowing exactly what you need to pick to maximize your profits while still keeping yourself safe.
+
+Furthermore, since the penalized players's money are distributed among the remaining players, playing passively to ensure your survival can still be very profitable.
