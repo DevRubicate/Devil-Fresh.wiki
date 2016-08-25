@@ -62,4 +62,9 @@ The idea behind these trigger words is not to make the player run back and forth
 While secrets may be unlocked, hints and tactics be uncovered, and NPC affection raised, the trigger words will always be strictly optional to the game. You can neglect them the entire way and still get to the end of the game.
 
 ## Item collection
+### Cards
 Scattered across the game's tile world there are 52 collectable items, themed to a deck of cards. They are hidden in places like garbage cans, tables, phone boots, etc. If the player stands still, they shimmer a bit so you can see them and not have to "check" every single tile.
+### Badges
+Certain high profile gamblers give out badges when you defeat them. Gotta catch them all!
+### Achievements
+Achievements are crazy, they are all about pulling off crazy true gambler stunts that no sane person would attempt, such as bluffing an enemy successfully five times in a row flawlessly, or going ALL IN over and over until you win.
