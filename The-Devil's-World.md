@@ -3,6 +3,10 @@ A dialog heavy game about gambling.
 # Gameplay
 While the game is themed to gambling, the true nature of the game is more like that of a puzzle game. The various gambling mini-games either have some sort of flaw that the player can figure out and exploit, or the player has some sort of tool or trick that he can use to bend the game in his favor.
 
+The game uses a top down grid based tile world, akin to Pokemon or the old Final Fantasy games. The player walks around on the grid and can interact with things such as NPCs and objects.
+
+The game also features several subsystems to help flesh out the experience, and to get the player immersed with the game, seeing it more as an adventure rather than a series of mini-games with a thin wrapper.
+
 # Mini-game concepts
 ## Russian Roulette
 A custom 9 chamber revolver is used. The enemy player puts in a bullet into one chamber, and then the player puts one bullet into another chamber, and the revolver is spun. The spinning animation takes a long time. The players take every other turn firing the gun towards themselves. A player may fire several times in a row if he wishes, and if he does, the enemy player must likewise fire as many times on his upcoming turn.
@@ -40,3 +44,21 @@ One thing to keep in mind is that it's possible for a player to bid $1 on each a
 Since the net worth of all players is always visible, during the last artifact's bidding round, the player can deduce how the situation might play out. For instance, if another player is in the lead, and they both bid $1, then it will be impossible to catch up. The player then knows that the only way to win is either to increase his net worth by winning the artifact, or by having the enemy player waste a lot of his net worth on the artifact. However, a smart enemy player will also know this, and use that when he decides how much to bid.
 
 One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for the final bid. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or easy to conquer by simply bidding their maximum plus one.
+
+# Story
+
+# Subsystems
+## NPC
+### NPC affection
+Throughout the game, the player interacts with many NPCs. All NPCs in the game has an affection value towards the player. This value is modified by the player's actions. The NPC's tone and familiarity with the player changes by a higher affection value, and new dialog might become available. The ending of the game might change drastically depending on what NPCs he has on friendly terms.
+### NPC dialog choices
+The game features dialog choices with NPCs, which affects NPC affection, and possibly other game related things. Lots of optional story is also hidden behind certain dialog choices, along with gameplay hints and gambling strategy.
+### NPC dialog trigger words
+Whenever an NPC talks, certain words stand out in a different color. These words can be "remembered" by the player by clicking on them. To avoid simply hoarding them, the player might have a max of 3 or 5 words he can remember at one time. These trigger words can then later be "used" on NPCs to bring it up as a subject, potentially triggering something important, uncovering secrets, or even getting new trigger words.
+
+The idea behind these trigger words is not to make the player run back and forth between every NPC to sequentially remember each trigger word and then test them on each NPC one by one. Rather, they are mostly handed out during story dialog that cannot be revised, so the player has to carefully pick and remember the words of topics he genuinely wants to learn more about from NPCs.
+
+While secrets may be unlocked, hints and tactics be uncovered, and NPC affection raised, the trigger words will always be strictly optional to the game. You can neglect them the entire way and still get to the end of the game.
+
+## Item collection
+Scattered across the game's tile world there are 52 collectable items, themed to a deck of cards. They are hidden in places like garbage cans, tables, phone boots, etc. If the player stands still, they shimmer a bit so you can see them and not have to "check" every single tile.
