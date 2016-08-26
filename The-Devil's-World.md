@@ -74,11 +74,18 @@ Because of the two-pirate situation, the highest ranked pirate can count on the 
 #### Four pirates
 Since there are four votes, and the highest ranked pirate has the tie-breaker, he only needs 1 other pirate to vote with him to end the game. Splitting 75% / 0% / 0% / 25% for instance might do it. But the lowest ranked pirate might vote against the split hoping that in the "three pirate" situation he will be offered more than 25%.
 
-##### Five pirates
+#### Five pirates
 It starts to become a bit fuzzy here. The highest ranking pirate needs 3 votes to win, and can't rely on his tie-breaker. He might try to tempt two pirates with a 50% / 0% / 25% / 25% split, but it's possible for them to up their winnings at their next chance by rejecting the split.
 
 ### Game issues
 Any normal person would get angry and spiteful at an 1% offer even if it's in their best interest to accept. We might not even want the players to behave like robots, but the game obviously becomes a lot harder and more random if emotions are the source of decisions. One possibility of helping the player make solid informed decisions might be to allow the pirates to walk around and talk to each other for a pause right before the voting, where a pirate might declare that he will vote yes or no depending on some criteria (or lie about it to manipulate your choices).
+
+### In-game usage
+The player's position among the pirates should not be completely random. Being the first or last pirate is very boring, as it means you are either eliminated right away or get very little power over the ultimate outcome.
+
+Also, having a whole lot of pirates and having the first few outcomes be static might be a good idea to give the player the right idea about the game. For instance, the crazy and greedy captain Blackbeard, the highest ranking pirate, might opt to give himself 100% and 0% to the others, only to have himself voted down. The first mate might give a very fair 10% / 10% / 10% / 10% / 10% / 10% / 10% / 10% / 10% / 10% to save his skin, and still be voted down, to show the player that getting rid of pirates even if they give a fair share can be beneficial.
+
+Ideally, the player should be around 7th to 5th from the last place, where there are few enough pirates left that some tactics can be used.
 
 # Story
 It's the Devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
