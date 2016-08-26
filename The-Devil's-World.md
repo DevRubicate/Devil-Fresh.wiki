@@ -50,7 +50,7 @@ One thing to keep in mind is that it's possible for a player to bid $1 on each a
 
 Since the net worth of all players is always visible, during the last artifact's bidding round, the player can deduce how the situation might play out if everybody plays rationally.
 
-One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for last few artifacts. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or they might be easy to defeat by simply bidding their wallet maximum plus one.
+One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for the last few artifacts. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or they might be easy to defeat by simply bidding their wallet maximum plus one.
 
 # Story
 It's the Devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
@@ -65,7 +65,7 @@ The last boss of the game. Needs an obviously amazing and epic showdown of gambl
 ## The Companion
 Early on the player should gain a companion that follows him around. This companion is somewhat naive about gambling, and the player's avatar often has to explain various obvious tactics and angles to some of the gambling games (as an added bonus we also tell the human player to get him started on cracking the game). This allows us to have ad-hoc arbitrary dialog pretty much whenever we need it, without it feeling unnatural (as an hostile gambling enemy might not be a natural target for conversation).
 
-As a twist, this companion might be somebody really important. Maybe somebody planted by the Devil to keep an eye on the player, or maybe some party responsible for the player's interloper entry into The Devil's World.
+As a twist, this companion might be somebody really important. Maybe somebody planted by the Devil to keep an eye on the player, or maybe some party responsible for the player's interloper entry into The Devil's World. It should probably be part of the final boss confrontation. Or maybe, after following the player around for the entire game, the companion is mysterious absent for the first time during the last confrontation.
 
 # Subsystems
 ## NPC
