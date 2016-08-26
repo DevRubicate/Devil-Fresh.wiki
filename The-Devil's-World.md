@@ -20,10 +20,6 @@ By putting the player's bullet right to the left or right of the enemy player's 
 ### Ingame Usage
 The player might win this out of pure luck, so the situation should probably be set up so that he has to defeat several opponents in a row, maybe in a very horrifying elimination qualifier round against a whole group of rivals.
 
-### Overview
-* On loss: kills the player
-* On win: No money gained (get the dying party's money?)
-
 ##Money Box
 ### Description
 There is a box. All players begin the game by paying the fee to participate in the game. The collective fees are all put in the box. The players then take turns withdrawing money from the box. Money can only be withdrawn in certain sized bulks, for instance the sizes might be: $100, $300, $500.
