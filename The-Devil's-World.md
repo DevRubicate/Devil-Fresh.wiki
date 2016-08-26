@@ -20,7 +20,7 @@ Ingame: The player might win this out of pure luck, so the situation should prob
 ##Money Box
 There is a box. All players begin the game by paying the fee to participate in the game. The collective fees are all put in the box. The players then take turns withdrawing money from the box. Money can only be withdrawn in certain sized bulks, for instance the sizes might be: $100, $300, $500.
 
-The game ends when the last money is withdrawn from the box. Then after the game is over, the player with the most money, and the player who withdrew the last money in the box, are both penalized. They lose the money they have withdrawn from the box this round. The money is distributed to the other players who were not penalized. In case of ties all tied players are penalized.
+The game ends when the last money is withdrawn from the box. Then after the game is over, the player with the most money, and the player who withdrew the last money in the box, are both penalized. They lose the money they have withdrawn from the box this game. The money is distributed to the other players who were not penalized. In case of ties for most money, all tied players are penalized.
 
 Solution: The most basic move is to grab $500 from the box every turn, since that maximizes your winnings. This means we can easily calculate how the game will end up unless somebody takes a lesser amount. For instance, if there are five players that each paid $2000 for a total of $10000 in the box, then $500 can be withdrawn 20 times, which means that the turn will rotate among the players 4 times before ending with the player right before the starting player.
 
