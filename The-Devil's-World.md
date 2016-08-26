@@ -52,6 +52,34 @@ Since the net worth of all players is always visible, during the last artifact's
 
 One important thing to keep in mind is that the player's wallets gets smaller as the artifacts are sold. That means the number of potential high enemy bids to watch out for lessens, especially for the last few artifacts. Several players might not even have enough money to cover the cost of the last artifact, and might be unwilling to bid at all, or they might be easy to defeat by simply bidding their wallet maximum plus one.
 
+## Pirate Ship
+### Description
+Several players are on a pirate ship, and are about to divide their looted gold among themselves. Each player is assigned a random rank, in sequence from top rank to bottom rank. The highest ranking pirate then proposes a split of the looted gold among the pirates in whatever amount he wishes. For instance, he might split it among himself as his three subordinates as 40% / 30% / 20% / 10%, giving himself the most, and the lowest subordinate the lowest amount.
+
+The pirates then all vote on this proposition, with the highest ranking pirate having a tie-breaker vote. If the proposition is accepted, the game ends and money is paid out. If the proposition is rejected, the pirate who put forth the proposal is forced to walk the plank, and is out of the game. If this happens, the next highest ranking pirate must put out his own proposal instead, which is then put up for vote.
+
+The highest ranking pirate also has the option to drop his rank lower instead of making a proposition. If he does, he goes down two ranks, and the newly highest ranked pirate is faced with the choice instead.
+
+### Tactics
+Eliminating pirates means there are less rivals to share the loot with. This is especially beneficial for lower ranking pirates who'd normally be given a very small portion of the loot.
+
+However, the fewer pirates there are, the more powerful the tie-breaker vote becomes.
+
+#### Two pirates
+When there are only two pirates left, the highest ranking pirate can give himself 100% of the gold, and win the vote against the lower ranking pirate with his tie-breaker vote.
+
+#### Three pirates
+Because of the two-pirate situation, the highest ranked pirate can count on the lowest ranking pirate's vote as long as he gives him more than nothing of the loot, such as a 80% / 0% / 20% split.
+
+#### Four pirates
+Since there are four votes, and the highest ranked pirate has the tie-breaker, he only needs 1 other pirate to vote with him to end the game. Splitting 75% / 0% / 0% / 25% for instance might do it. But the lowest ranked pirate might vote against the split hoping that in the "three pirate" situation he will be offered more than 25%.
+
+##### Five pirates
+It starts to become a bit fuzzy here. The highest ranking pirate needs 3 votes to win, and can't rely on his tie-breaker. He might try to tempt two pirates with a 50% / 0% / 25% / 25% split, but it's possible for them to up their winnings at their next chance by rejecting the split.
+
+### Game issues
+Any normal person would get angry and spiteful at an 1% offer even if it's in their best interest to accept. We might not even want the players to behave like robots, but the game obviously becomes a lot harder and more random if emotions are the source of decisions. One possibility of helping the player make solid informed decisions might be to allow the pirates to walk around and talk to each other for a pause right before the voting, where a pirate might declare that he will vote yes or no depending on some criteria (or lie about it to manipulate your choices).
+
 # Story
 It's the Devil's world yo. His world, his rules. And his rules is that gambling decides everything. Physical violence is impossible, you rob people by gambling them blind.
 ## Player
