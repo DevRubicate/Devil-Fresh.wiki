@@ -13,6 +13,7 @@
 * [[List of Platformer Mechanics]]
 * [[Grokking]]
 * [[Fuzzy Stats]]
+* [[Dynamic Design]]
 
 ## Content Tropes
 * [[Super Lockdown Spooky Prisoner]]
