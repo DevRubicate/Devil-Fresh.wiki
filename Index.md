@@ -6,6 +6,7 @@
 * [[The Knight and the Thief]]
 * [[Fighting Platformer]]
 * [[The Giant Slayer]]
+* [[Hungry Mimic Chest]]
 
 ## Game Design Tropes
 * [[Anti-Fun]]
