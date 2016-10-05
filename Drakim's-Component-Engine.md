@@ -7,3 +7,5 @@
 [Hitbox](Component Hitbox)
 
 [Position](Component Position)
+
+[Velocity](Component Velocity)
