@@ -3,12 +3,19 @@ While it's possible to have the appearance of movement by just repeatedly using 
 
 # Events
 **setVelocity** (x:Int, y:Int)
+
 **addVelocity** (x:Int, y:Int)
+
 **reduceVelocity** (x:Int, y:Int)
+
 **increaseVelocity** (x:Int, y:Int)
+
 **reverseVelocityX** ()
+
 **reverseVelocityY** ()
+
 **move** (x:Int, y:Int)
+
 **update** ()
 
 # Details
