@@ -5,4 +5,5 @@
 
 ## Gameplay
 [Hitbox](Component Hitbox)
+
 [Position](Component Position)
