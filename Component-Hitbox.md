@@ -1,6 +1,11 @@
+# Description
 The Component Hitbox allows an entity to collide, touch and overlap with other entities who also have the Component Hitbox. The two primary aspects of this functionality is to provide solid physical reality to stand upon, and to make entities do things to each other.
 
-# Physical Overlap
+# Events
+**addHitbox** (name:String, group:String, priority:Int, x:Int, y:Int, w:Int, h:Int)
+
+# Details
+### Physical Overlap
 Two physical hitboxes cannot move into each other. This is the way we have walls, platforms and solid objects in the game.
 
 > **Question:** What of two hitboxes overlap during a micro-step?
@@ -31,7 +36,7 @@ Two physical hitboxes cannot move into each other. This is the way we have walls
 
 > **Answer:** Give the "crushed" event to the hitbox, and treat the two infinite mass hitboxes as pushing each other.
 
-# Physical Touch
+### Physical Touch
 Touching means physical hitboxes are right next to each other, so closely that if they were to move any closer to each other they would be overlapping. Touching is defined to happen in one of four directions: up, right, down, and left. Touching is identity-unspecific, meaning an entity does not know what it is touching, merely that it is is touching something physical. Furthermore, entities do not care if they are touching one or five things, being touched is a binary state.
 
 > **Question:** What happens when two hitboxes touch?
@@ -44,7 +49,7 @@ Touching means physical hitboxes are right next to each other, so closely that i
 
 > **Answer:** Each entity is given an event corresponding to the direction of the touch: "lossUp", "lossRight", "lossDown", and "lossLeft". However, this is only true if there is nothing else still touching in that direction. For instance, if two players are standing on a platform, and one of them jumps, then the jumping player will see "lossDown" but the platform will not see "lossUp" since the other player is still standing on it.
 
-# Hitbox Collision
+### Hitbox Collision
 A collision happens when two hitboxes are overlapping. By default it does nothing, but it allows us to put in behavior on entities for when they collide with other entities.
 
 > **Question:** What happens when two hitboxes collide?
@@ -52,7 +57,7 @@ A collision happens when two hitboxes are overlapping. By default it does nothin
 > **Answer:** Each entity is given a "collision" event every cycle where they keep overlapping.
 
 
-# Hitbox Overlap
+### Hitbox Overlap
 Unlike collision, overlap only triggers the first cycle where two hitboxes are overlapping.
 
 > **Question:** What happens when two hitboxes overlap?
