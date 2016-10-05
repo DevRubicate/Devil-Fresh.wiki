@@ -10,6 +10,8 @@
 
 [Hitbox](Component Hitbox)
 
+[Physicality](Component Physicality)
+
 [Position](Component Position)
 
 [Velocity](Component Velocity)
