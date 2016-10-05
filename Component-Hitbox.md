@@ -1,5 +1,5 @@
 # Description
-The hitbox component allows an entity to collide, touch and overlap with other entities. The two primary aspects of this functionality is to provide solid physical reality to stand upon, and to make entities do things to each other.
+The hitbox component allows an entity to collide, touch and overlap with other entities. The two primary aspects of this functionality is to provide solid physical things to stand on and touch (like floors and walls), and to make entities do things to each other (like fireballs and coins).
 
 # Events
 **addHitbox** (name:String, group:String, priority:Int, x:Int, y:Int, w:Int, h:Int)
