@@ -1,2 +1,7 @@
 # List of components
+
+## Level
+[Universe](Component Universe)
+
+## Gameplay
 [Hitbox](Component Hitbox)
