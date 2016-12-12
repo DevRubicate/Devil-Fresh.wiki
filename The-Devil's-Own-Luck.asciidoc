@@ -106,3 +106,12 @@ Gems are rare treasures that can be attached to other things to buff them. When 
 When a gem is attached to something, it has modifiers depending on the color. So a Rare Ruby might say "50% more red, 75% less green and blue", so if attached to Foolish Fabian, it would make his text go "**100%** more gold from spins, but the Grim Reaper option is **25%** bigger."
 
 Gems can be arbitrarily attached and detached from talents and companions, by dragging. Obviously some combinations are completely broken, but that's intentional.
+
+# Quest
+Each day you gain 3 quests to complete. When you complete a quest, you gain the reward listed under it.
+* Capture monster - A monster option appears in the wheel and you "capture" it by landing on it.
+* Grim Reaper - Hit the Grim Reaper X times to complete the quest.
+* Spend 5 golden tickets - Spin the Rare Wheel 5 times.
+* Break 3 milestone barriers - Buy yourself past 3 milestone barriers
+* Wheel combo - Spin your way up to a x50 combo
+* Wheel spin - Spin the wheel 100 times.
