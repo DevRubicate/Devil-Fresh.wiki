@@ -1,8 +1,4 @@
-An idle game centered around gambling.
-
-
-# Gameplay
-The player earns gold though both passive sources and active action from the player. The gold can be spent to exponentially increase how much gold the player earns.
+An idle game centered around gambling. The player earns gold though both passive sources and active action from the player. The gold can be spent to exponentially increase how much gold the player earns. The fun part of the game is discovering insane combos and builds with the various stuff and upgrades you acquire.
 
 # Passive Income
 By spending gold the player increases how much gold he earns per second from passive sources. Each time a passive income source is upgraded, the next upgrade costs more.
