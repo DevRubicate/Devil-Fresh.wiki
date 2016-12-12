@@ -5,10 +5,10 @@ By spending gold the player increases how much gold he earns per second from pas
 
 > How many different sources should there be, and how should they be grouped? Any Gimmick?
 
-## Passive source milestones
-At numeric intervals, the passive sources reach a milestone barrier, where upgrading them is much more expensive, but also nets a much bigger reward. So for instance, if you have 99 hotels, buying the 100th hotel might cost x30 times as much, but also boost all hotels in some very visible way.
+### Passive source milestones
+At numeric upgrade intervals the passive sources reach a milestone barrier, where upgrading them is much more expensive, but also nets a much bigger reward. So for instance, if you have 99 hotels, buying the 100th hotel might cost x30 times as much, but also boost all hotels in some very visible way. After crossing the milestone barrier the price goes down to the normal formula again. In general, the milestone barriers gives more bang for the buck than normal, but are obviously hard to save up to.
 
-> How frequently should the milestone barrier occur, and what reward should it boost with?
+> How frequently should the milestone barrier occur, and what reward should it boost with? It should be flashy and motivating.
 
 # Active Income
 The player can click to spin a roulette wheel that's prominently in the center of the screen. When it comes to a stop, the player is given a reward depending on where it stopped.
