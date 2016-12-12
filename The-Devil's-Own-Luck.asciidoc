@@ -29,43 +29,40 @@ There are other options on the wheel that gives out special rewards: Golden Tick
 The player can spend gold to buy talent points. Each time they do, the cost of the next talent point doubles. Talent points unlocked are permanent, if you reset your progress they are merely unallocated for you. The talent points are spent in the talent tree, themed after the seven deadly sins. Some more advanced talents have basic talents are prerequisites. Talents can be bought multiply times to increase their effect, but each time it costs more talent points.
 
 ## Deadly Sin - Lust
-* The wheel completes it's spin 5% / 10% / 15% / 20% / 25% faster.
+* The wheel completes it's spin (red)% faster, but passive income goes down by (blue)%.
 
 ## Deadly Sin - Gluttony
-* You have a 2% / 4% / 6% / 8% / 10% chance of not spending a golden ticket when using it.
+* You have a (green)% chance of not spending a golden ticket when using it, but wheel gives (red)% less gold.
 
 ## Deadly Sin - Greed
-* 5% / 10% / 15% / 20% / 25% more gold from the wheel.
-* 5% / 10% / 15% / 20% / 25% more gold from passive sources.
-* The special reward section of the wheel becomes 10% / 20% / 30% / 40% / 50% larger.
+* (blue)% more gold from the wheel, but special reward option is (green)% smaller.
+* (blue)% more gold from passive sources, but special reward option is (green)% smaller.
+* The special reward option of the wheel becomes (blue)% larger, but wheel spins (red)% slower.
 
 ## Deadly Sin - Sloth
-* The wheel spins itself (or more frequently).
-* The milestone barrier of passive income sources is 5% / 10% / 15% / 20% / 25%  cheaper.
+* The milestone barriers are (green)% cheaper, but wheel gives (red)% less gold.
 
 ## Deadly Sin - Wrath
-* The grim reaper option on the wheel is 10% / 20% / 30% / 40% / 50% smaller.
+* The grim reaper option on the wheel is (green)% smaller, but passive income is (red)% smaller.
 
 ## Deadly Sin - Envy
-* When the wheel stops, have a 10% / 20% / 30% / 40% / 50% chance of getting the neighboring rewards too.
+* Have a (red)% chance of getting the neighboring rewards on wheel, but milestone barriers cost (blue)% more.
 
 ## Deadly Sin - Pride
-* The bonus for keeping the wheel spinning is increased by 5% / 10% / 15% / 20% / 25%.
+* The bonus for keeping the wheel spinning is increased by (red)%, but Grim Reaper option is (blue)% larger.
 
 # Companions
 The player can equip a limited number of these. They provide completely unique bonuses, and unlike talent points are acquired in a random and unpredictable way.
 
 ## List of companions
-* Bruisin' Bruce - The Grim Reaper option gives a golden ticket.
-* Clever Clarence - Each time you earn a golden ticket you gain two.
-* Foolish Fabian - x2 more gold from spins, but the Grim Reaper option is x2 as big.
-* Scarlet Simon - x4 more gold if the wheel lands on red.
-
-> I feel companions should also have an important secondary effect, like maybe every single one of them has some effect on the wheel in addition to their main effect.
+* Bruisin' Bruce - The Grim Reaper option is (red)100% smaller, but special reward is (blue)50% smaller.
+* Clever Clarence - (red)75% chance of getting an extra golden ticket, but passive income is (blue)25% lower.
+* Foolish Fabian - (red)50% more gold from wheel, but the Grim Reaper option is (blue)100% bigger.
+* Scarlet Simon - (red)200% more gold if the wheel lands on red.
 
 # Gem System
-Gems are rare treasures that can be attached to other things to buff them. When it comes to talent points, companions and such things, in the description of their effects, all their numerical effects are in a specific color. So Foolish Fabian has the text "**x2** more gold from spins, but the Grim Reaper option is **x2** as big.", where the first bold number is red, and the second bold number is green.
+Gems are rare treasures that can be attached to other things to buff them. When it comes to talent points, companions and such things, in the description of their effects, all their numerical effects are in a specific color.
 
-When a gem is attached to something, it has modifiers depending on the color. So a Rare Ruby might say "%50 more red, 75% less green and blue", so if attached to Foolish Fabian, it would make his text go "**x3** more gold from spins, but the Grim Reaper option is **x1.25** as big."
+When a gem is attached to something, it has modifiers depending on the color. So a Rare Ruby might say "%50 more red, 75% less green and blue", so if attached to Foolish Fabian, it would make his text go "**100%** more gold from spins, but the Grim Reaper option is **25%** bigger."
 
-Gems can be arbitrarily attached and detached from talents and companions.
+Gems can be arbitrarily attached and detached from talents and companions. Obviously some combinations are completely broken, but that's intentional.
