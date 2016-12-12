@@ -65,4 +65,4 @@ Gems are rare treasures that can be attached to other things to buff them. When 
 
 When a gem is attached to something, it has modifiers depending on the color. So a Rare Ruby might say "%50 more red, 75% less green and blue", so if attached to Foolish Fabian, it would make his text go "**100%** more gold from spins, but the Grim Reaper option is **25%** bigger."
 
-Gems can be arbitrarily attached and detached from talents and companions. Obviously some combinations are completely broken, but that's intentional.
+Gems can be arbitrarily attached and detached from talents and companions, by dragging. Obviously some combinations are completely broken, but that's intentional.
