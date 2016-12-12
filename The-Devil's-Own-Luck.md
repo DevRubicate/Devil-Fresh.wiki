@@ -1,3 +1,5 @@
+<span style="color:red">red</span>
+
 An idle game centered around gambling. The player earns gold though both passive sources and active action from the player. The gold can be spent to exponentially increase how much gold the player earns. The fun part of the game is discovering insane combos and builds with the various stuff and upgrades you acquire.
 
 # Passive Income
@@ -12,17 +14,18 @@ At numeric upgrade intervals the passive sources reach a milestone barrier, wher
 
 # Active Income
 The player can click to spin a roulette wheel that's prominently in the center of the screen. When it comes to a stop, the player is given a reward depending on where it stopped.
-> Should the wheel spin by itself with upgradeable frequency when the player is afk/offline? In general it seems wise not to make all wheel-related gameplay elements only available if you constantly tap.
 
-> Should the player be able to tap the spinning wheel to keep it spinning, getting a bonus multiplier?
+If the player taps the wheel while it's still spinning, it regains it's speed, and a big multiplier sign pops up. Each time you tap, the wheel keeps spinning and the multiplier grows. When you finally stop tapping, the wheel stops and you gain your reward multiplied by the multiplier sign. The multiplier drains back to zero again after that.
 
 ## Wheel possibilities
 ### Gold reward
-When the wheel stops on this option, the player is given gold.
+When the wheel stops on this option, the player is given gold. The amount of gold depends on your average passive income, and specifically where on the wheel it stopped.
+
 ### Grim Reaper
-When the wheel stops on this option, the player is given nothing. (some other minor punishment?)
+When the wheel stops on this option, the player is given nothing. However, the reward you "should" have gotten is put in a treasure chest you can win later in one of the more rare gambles, hyping you up as it becomes ever more ludicrously filled with lost treasure.
+
 ### Special reward
-There are other options on the wheel that gives out special rewards, such as golden tickets and items.
+There are other options on the wheel that gives out special rewards: Golden Tickets, Companions, Gems, Talent Points.
 
 # Talent points
 The player can spend gold to buy talent points. Each time they do, the cost of the next talent point doubles. Talent points unlocked are permanent, if you reset your progress they are merely unallocated for you. The talent points are spent in the talent tree, themed after the seven deadly sins. Some more advanced talents have basic talents are prerequisites. Talents can be bought multiply times to increase their effect, but each time it costs more talent points.
