@@ -15,15 +15,43 @@ The player can click to spin a roulette wheel that's prominently in the center o
 
 If the player taps the wheel while it's still spinning, it regains it's speed, and a big multiplier sign pops up. Each time you tap, the wheel keeps spinning and the multiplier grows. When you finally stop tapping, the wheel stops and you gain your reward multiplied by the multiplier sign. The multiplier drains back to zero again after that.
 
-## Wheel possibilities
+## Normal Wheel
+The normal wheel is free of charge to spin, it only costs you the time it takes to spin. It's the replacement for your standard "click" mechanic in an idle.
 ### Gold reward
 When the wheel stops on this option, the player is given gold. The amount of gold depends on your average passive income, and specifically where on the wheel it stopped.
 
 ### Grim Reaper
 When the wheel stops on this option, the player is given nothing. However, the reward you "should" have gotten is put in a treasure chest you can win later in one of the more rare gambles, hyping you up as it becomes ever more ludicrously filled with lost treasure.
 
-### Special reward
-There are other options on the wheel that gives out special rewards: Golden Tickets, Companions, Gems, Talent Points.
+### Golden ticket
+Gives out one golden ticket that you can use to spin the Rare Wheel.
+
+## Rare Wheel
+The rare wheel costs one golden ticket to spin, but it also has much much juicier rewards.
+### Gold reward
+Like the normal wheel, but seriously multiplied up. We are talking x50 the amount.
+### Companion
+A new companion, free of charge, randomly selected from those you don't have.
+### Talent Point
+You get a new talent point, as if you had bought it, but without having to spend any gold (price still rises).
+### Gem
+You get a random gem.
+### Ancient Ticket
+You get one ancient ticket that you can use to spin the Ancient Wheel.
+
+## Ancient Wheel
+### Companion
+A new companion, free of charge, randomly selected from those you don't have.
+### Talent Point
+You get a new talent point, as if you had bought it, but without having to spend any gold (price still rises).
+### Gem
+You get a random gem.
+### Rare Gem
+You get a random gem that's much stronger than the normal gems.
+### 30 Golden Tickets
+You gain 30 golden tickets.
+### Time warp
+You gain a one use time 6 hour time warp item.
 
 # Talent points
 The player can spend gold to buy talent points. Each time they do, the cost of the next talent point doubles. Talent points unlocked are permanent, if you reset your progress they are merely unallocated for you. The talent points are spent in the talent tree, themed after the seven deadly sins. Some more advanced talents have basic talents are prerequisites. Talents can be bought multiply times to increase their effect, but each time it costs more talent points.
