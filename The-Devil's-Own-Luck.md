@@ -54,3 +54,21 @@ The player can spend gold to buy talent points. Each time they do, the cost of t
 
 ## Deadly Sin - Pride
 * The bonus for keeping the wheel spinning is increased by 5% / 10% / 15% / 20% / 25%.
+
+# Companions
+The player can equip a limited number of these. They provide completely unique bonuses, and unlike talent points are acquired in a random and unpredictable way.
+
+## List of companions
+* Bruisin' Bruce - The Grim Reaper option gives a golden ticket.
+* Clever Clarence - Each time you earn a golden ticket you gain two.
+* Foolish Fabian - x2 more gold from spins, but the Grim Reaper option is x2 as big.
+* Scarlet Simon - x4 more gold if the wheel lands on red.
+
+> I feel companions should also have an important secondary effect, like maybe every single one of them has some effect on the wheel in addition to their main effect.
+
+# Gem System
+Gems are rare treasures that can be attached to other things to buff them. When it comes to talent points, companions and such things, in the description of their effects, all their numerical effects are in a specific color. So Foolish Fabian has the text "**x2** more gold from spins, but the Grim Reaper option is **x2** as big.", where the first bold number is red, and the second bold number is green.
+
+When a gem is attached to something, it has modifiers depending on the color. So a Rare Ruby might say "%50 more red, 75% less green and blue", so if attached to Foolish Fabian, it would make his text go "**x3** more gold from spins, but the Grim Reaper option is **x1.25** as big."
+
+Gems can be arbitrarily attached and detached from talents and companions.
