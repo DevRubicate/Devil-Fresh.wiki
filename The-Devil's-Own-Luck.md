@@ -6,9 +6,12 @@ The player earns gold though both passive sources and active action from the pla
 
 # Passive Income
 By spending gold the player increases how much gold he earns per second from passive sources. Each time a passive income source is upgraded, the next upgrade costs more.
+
 > How many different sources should there be, and how should they be grouped? Any Gimmick?
+
 ## Passive source milestones
 At numeric intervals, the passive sources reach a milestone barrier, where upgrading them is much more expensive, but also nets a much bigger reward. So for instance, if you have 99 hotels, buying the 100th hotel might cost x30 times as much, but also boost all hotels in some very visible way.
+
 > How frequently should the milestone barrier occur, and what reward should it boost with?
 
 # Active Income
@@ -16,6 +19,7 @@ The player can click to spin a roulette wheel that's prominently in the center o
 > Should the wheel spin by itself with upgradeable frequency when the player is afk/offline? In general it seems wise not to make all wheel-related gameplay elements only available if you constantly tap.
 
 > Should the player be able to tap the spinning wheel to keep it spinning, getting a bonus multiplier?
+
 ## Wheel possibilities
 ### Gold reward
 When the wheel stops on this option, the player is given gold.
