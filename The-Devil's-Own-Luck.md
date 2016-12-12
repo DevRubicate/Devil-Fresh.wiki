@@ -1,0 +1,52 @@
+An idle game centered around gambling.
+
+
+# Gameplay
+The player earns gold though both passive sources and active action from the player. The gold can be spent to exponentially increase how much gold the player earns.
+
+# Passive Income
+By spending gold the player increases how much gold he earns per second from passive sources. Each time a passive income source is upgraded, the next upgrade costs more.
+> How many different sources should there be, and how should they be grouped? Any Gimmick?
+## Passive source milestones
+At numeric intervals, the passive sources reach a milestone barrier, where upgrading them is much more expensive, but also nets a much bigger reward. So for instance, if you have 99 hotels, buying the 100th hotel might cost x30 times as much, but also boost all hotels in some very visible way.
+> How frequently should the milestone barrier occur, and what reward should it boost with?
+
+# Active Income
+The player can click to spin a roulette wheel that's prominently in the center of the screen. When it comes to a stop, the player is given a reward depending on where it stopped.
+> Should the wheel spin by itself with upgradeable frequency when the player is afk/offline? In general it seems wise not to make all wheel-related gameplay elements only available if you constantly tap.
+
+> Should the player be able to tap the spinning wheel to keep it spinning, getting a bonus multiplier?
+## Wheel possibilities
+### Gold reward
+When the wheel stops on this option, the player is given gold.
+### Grim Reaper
+When the wheel stops on this option, the player is given nothing. (some other minor punishment?)
+### Special reward
+There are other options on the wheel that gives out special rewards, such as golden tickets and items.
+
+# Talent points
+The player can spend gold to buy talent points. Each time they do, the cost of the next talent point doubles. Talent points unlocked are permanent, if you reset your progress they are merely unallocated for you. The talent points are spent in the talent tree, themed after the seven deadly sins. Some more advanced talents have basic talents are prerequisites. Talents can be bought multiply times to increase their effect, but each time it costs more talent points.
+
+## Deadly Sin - Lust
+* The wheel completes it's spin 5% / 10% / 15% / 20% / 25% faster.
+
+## Deadly Sin - Gluttony
+* You have a 2% / 4% / 6% / 8% / 10% chance of not spending a golden ticket when using it.
+
+## Deadly Sin - Greed
+* 5% / 10% / 15% / 20% / 25% more gold from the wheel.
+* 5% / 10% / 15% / 20% / 25% more gold from passive sources.
+* The special reward section of the wheel becomes 10% / 20% / 30% / 40% / 50% larger.
+
+## Deadly Sin - Sloth
+* The wheel spins itself (or more frequently).
+* The milestone barrier of passive income sources is 5% / 10% / 15% / 20% / 25%  cheaper.
+
+## Deadly Sin - Wrath
+* The grim reaper option on the wheel is 10% / 20% / 30% / 40% / 50% smaller.
+
+## Deadly Sin - Envy
+* When the wheel stops, have a 10% / 20% / 30% / 40% / 50% chance of getting the neighboring rewards too.
+
+## Deadly Sin - Pride
+* The bonus for keeping the wheel spinning is increased by 5% / 10% / 15% / 20% / 25%.
