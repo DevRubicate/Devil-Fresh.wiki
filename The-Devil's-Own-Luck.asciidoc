@@ -28,28 +28,40 @@ Gives out one golden ticket that you can use to spin the Rare Wheel.
 
 ## Rare Wheel
 The rare wheel costs one golden ticket to spin, but it also has much much juicier rewards.
+
 ### Gold reward
 Like the normal wheel, but seriously multiplied up. We are talking x50 the amount.
+
 ### Companion
 A new companion, free of charge, randomly selected from those you don't have.
+
 ### Talent Point
 You get a new talent point, as if you had bought it, but without having to spend any gold (price still rises).
+
 ### Gem
 You get a random gem.
+
 ### Ancient Ticket
 You get one ancient ticket that you can use to spin the Ancient Wheel.
 
 ## Ancient Wheel
+The most rare of gambling wheels.
+
 ### Companion
 A new companion, free of charge, randomly selected from those you don't have.
+
 ### Talent Point
 You get a new talent point, as if you had bought it, but without having to spend any gold (price still rises).
+
 ### Gem
 You get a random gem.
+
 ### Rare Gem
 You get a random gem that's much stronger than the normal gems.
+
 ### 30 Golden Tickets
 You gain 30 golden tickets.
+
 ### Time warp
 You gain a one use time 6 hour time warp item.
 
