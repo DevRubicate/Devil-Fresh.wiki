@@ -7,6 +7,7 @@
 * [[Fighting Platformer]]
 * [[The Giant Slayer]]
 * [[Hungry Mimic Chest]]
+* [[The Devil's Own Luck]]
 
 ## Game Design Tropes
 * [[Anti-Fun]]
@@ -19,3 +20,19 @@
 ## Content Tropes
 * [[Super Lockdown Spooky Prisoner]]
 * [[Devil Gamble]]
+
+## Game Mechanics
+* [[Crumbling Tile]]
+* [[Disappearing Color Tile]]
+* [[Spring]]
+
+## Components
+* [[Drakim's Component Engine]]
+* [[Component Dying]]
+* [[Component Graphic]]
+* [[Component Health]]
+* [[Component Hitbox]]
+* [[Component Physicality]]
+* [[Component Position]]
+* [[Component Universe]]
+* [[Component Velocity]]
