@@ -16,6 +16,7 @@
 * [[Grokking]]
 * [[Fuzzy Stats]]
 * [[Dynamic Design]]
+* [[Game Purposes]]
 
 ## Content Tropes
 * [[Super Lockdown Spooky Prisoner]]
